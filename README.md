@@ -9,7 +9,7 @@ A Claude Code adaptation of an editorial figure-style skill: 600 DPI charts (Pyt
 Requires [Claude Code](https://claude.com/claude-code) (desktop app Code tab or the `claude` CLI).
 
 ```bash
-git clone <this-repo-url> ~/.claude/skills/nature-news-and-views-style
+git clone https://github.com/jpazz97/figure_generation.git ~/.claude/skills/nature-news-and-views-style
 ```
 
 Update later with:
